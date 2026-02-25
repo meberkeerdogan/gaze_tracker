@@ -1,0 +1,7874 @@
+{
+  "session_id": "20260225_153517",
+  "mode": "debug",
+  "duration_sec": 52.32,
+  "statistics": {
+    "outside_sec": 26.93,
+    "inside_sec": 24.15,
+    "unknown_sec": 1.25,
+    "outside_pct": 52.7,
+    "inside_pct": 47.3,
+    "transitions": 3,
+    "blink_count": 0,
+    "max_outside_fixation_sec": 20.51,
+    "max_inside_fixation_sec": 20.7
+  },
+  "events": [
+    {
+      "timestamp": 0.158,
+      "zone": "INSIDE",
+      "gaze_x": 0.325,
+      "gaze_y": 0.675,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.2,
+      "zone": "INSIDE",
+      "gaze_x": 0.2113,
+      "gaze_y": 0.7888,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.231,
+      "zone": "INSIDE",
+      "gaze_x": 0.1373,
+      "gaze_y": 0.8627,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.266,
+      "zone": "INSIDE",
+      "gaze_x": 0.0893,
+      "gaze_y": 0.9107,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.295,
+      "zone": "INSIDE",
+      "gaze_x": 0.058,
+      "gaze_y": 0.942,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.328,
+      "zone": "INSIDE",
+      "gaze_x": 0.0377,
+      "gaze_y": 0.9623,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.359,
+      "zone": "INSIDE",
+      "gaze_x": 0.0245,
+      "gaze_y": 0.9755,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.393,
+      "zone": "INSIDE",
+      "gaze_x": 0.0159,
+      "gaze_y": 0.9841,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.422,
+      "zone": "INSIDE",
+      "gaze_x": 0.0104,
+      "gaze_y": 0.9896,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.454,
+      "zone": "INSIDE",
+      "gaze_x": 0.0067,
+      "gaze_y": 0.9933,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.504,
+      "zone": "INSIDE",
+      "gaze_x": 0.0044,
+      "gaze_y": 0.9956,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.535,
+      "zone": "INSIDE",
+      "gaze_x": 0.0028,
+      "gaze_y": 0.9972,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.569,
+      "zone": "INSIDE",
+      "gaze_x": 0.0018,
+      "gaze_y": 0.9982,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.6,
+      "zone": "INSIDE",
+      "gaze_x": 0.0012,
+      "gaze_y": 0.9988,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.632,
+      "zone": "INSIDE",
+      "gaze_x": 0.0008,
+      "gaze_y": 0.9992,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.663,
+      "zone": "INSIDE",
+      "gaze_x": 0.0005,
+      "gaze_y": 0.9995,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.697,
+      "zone": "INSIDE",
+      "gaze_x": 0.0003,
+      "gaze_y": 0.9997,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.728,
+      "zone": "INSIDE",
+      "gaze_x": 0.0002,
+      "gaze_y": 0.9998,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.761,
+      "zone": "INSIDE",
+      "gaze_x": 0.0001,
+      "gaze_y": 0.9999,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.807,
+      "zone": "INSIDE",
+      "gaze_x": 0.0001,
+      "gaze_y": 0.9999,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.839,
+      "zone": "INSIDE",
+      "gaze_x": 0.0001,
+      "gaze_y": 0.9999,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.871,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.904,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.935,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 0.968,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.0,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.031,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.064,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.112,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.144,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.175,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.207,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.24,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.271,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.304,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.337,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.369,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.416,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.447,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.48,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.513,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.544,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.576,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.609,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.641,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.673,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.704,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.752,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.784,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.817,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.849,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.881,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 0.992,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.912,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.944,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 1.978,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.011,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.057,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.088,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.12,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.153,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.185,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.215,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.247,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.279,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.311,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.36,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.393,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 0.999,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.424,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.456,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 0.988,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.489,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 0.99,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.521,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.552,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.583,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.615,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.665,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.695,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.729,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.76,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.792,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.825,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.855,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.887,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.919,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.969,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 2.999,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.032,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.063,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.096,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.127,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.159,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.192,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.223,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.27,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.304,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.335,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.368,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.401,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.431,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.464,
+      "zone": "INSIDE",
+      "gaze_x": 0.1752,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.495,
+      "zone": "INSIDE",
+      "gaze_x": 0.344,
+      "gaze_y": 1.0,
+      "confidence": 0.984,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.529,
+      "zone": "INSIDE",
+      "gaze_x": 0.57,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.559,
+      "zone": "INSIDE",
+      "gaze_x": 0.7205,
+      "gaze_y": 0.7407,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.607,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.8183,
+      "gaze_y": 0.4814,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.642,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.8819,
+      "gaze_y": 0.3129,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.671,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.9232,
+      "gaze_y": 0.2034,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.703,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.9501,
+      "gaze_y": 0.1322,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.736,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.9676,
+      "gaze_y": 0.3768,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.768,
+      "zone": "INSIDE",
+      "gaze_x": 0.8949,
+      "gaze_y": 0.5949,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.799,
+      "zone": "INSIDE",
+      "gaze_x": 0.792,
+      "gaze_y": 0.7367,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.831,
+      "zone": "INSIDE",
+      "gaze_x": 0.6347,
+      "gaze_y": 0.8288,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.864,
+      "zone": "INSIDE",
+      "gaze_x": 0.4126,
+      "gaze_y": 0.8888,
+      "confidence": 0.974,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.913,
+      "zone": "INSIDE",
+      "gaze_x": 0.2682,
+      "gaze_y": 0.9277,
+      "confidence": 0.981,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.945,
+      "zone": "INSIDE",
+      "gaze_x": 0.1743,
+      "gaze_y": 0.953,
+      "confidence": 0.98,
+      "is_blink": false
+    },
+    {
+      "timestamp": 3.975,
+      "zone": "INSIDE",
+      "gaze_x": 0.1133,
+      "gaze_y": 0.9694,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.007,
+      "zone": "INSIDE",
+      "gaze_x": 0.0736,
+      "gaze_y": 0.9801,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.039,
+      "zone": "INSIDE",
+      "gaze_x": 0.0479,
+      "gaze_y": 0.9871,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.071,
+      "zone": "INSIDE",
+      "gaze_x": 0.0311,
+      "gaze_y": 0.9916,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.103,
+      "zone": "INSIDE",
+      "gaze_x": 0.0202,
+      "gaze_y": 0.9945,
+      "confidence": 0.946,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.135,
+      "zone": "INSIDE",
+      "gaze_x": 0.0131,
+      "gaze_y": 0.9965,
+      "confidence": 0.896,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.169,
+      "zone": "INSIDE",
+      "gaze_x": 0.0085,
+      "gaze_y": 0.9977,
+      "confidence": 0.924,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.216,
+      "zone": "INSIDE",
+      "gaze_x": 0.0056,
+      "gaze_y": 0.9985,
+      "confidence": 0.965,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.247,
+      "zone": "INSIDE",
+      "gaze_x": 0.0036,
+      "gaze_y": 0.999,
+      "confidence": 0.985,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.279,
+      "zone": "INSIDE",
+      "gaze_x": 0.0023,
+      "gaze_y": 0.9994,
+      "confidence": 0.963,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.311,
+      "zone": "INSIDE",
+      "gaze_x": 0.0015,
+      "gaze_y": 0.9996,
+      "confidence": 0.948,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.344,
+      "zone": "INSIDE",
+      "gaze_x": 0.001,
+      "gaze_y": 0.9997,
+      "confidence": 0.975,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.377,
+      "zone": "INSIDE",
+      "gaze_x": 0.0006,
+      "gaze_y": 0.9998,
+      "confidence": 0.954,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.41,
+      "zone": "INSIDE",
+      "gaze_x": 0.0004,
+      "gaze_y": 0.9999,
+      "confidence": 0.955,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.442,
+      "zone": "INSIDE",
+      "gaze_x": 0.0003,
+      "gaze_y": 0.9999,
+      "confidence": 0.952,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.473,
+      "zone": "INSIDE",
+      "gaze_x": 0.0002,
+      "gaze_y": 1.0,
+      "confidence": 0.922,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.52,
+      "zone": "INSIDE",
+      "gaze_x": 0.0001,
+      "gaze_y": 1.0,
+      "confidence": 0.963,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.553,
+      "zone": "INSIDE",
+      "gaze_x": 0.0001,
+      "gaze_y": 1.0,
+      "confidence": 0.915,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.585,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 0.986,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.616,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.648,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.681,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.712,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.744,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.777,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.825,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.857,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.888,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.92,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.952,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 4.984,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 0.815,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.017,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 0.714,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.048,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 0.722,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.082,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 0.739,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.128,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 0.738,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.162,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 0.722,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.192,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 0.713,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.225,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 0.732,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.256,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 0.925,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.29,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.322,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.353,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.384,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.433,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.463,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.497,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.527,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.56,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.592,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 5.626,
+      "zone": "INSIDE",
+      "gaze_x": 0.0,
+      "gaze_y": 1.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 24.457,
+      "zone": "INSIDE",
+      "gaze_x": 0.35,
+      "gaze_y": 0.65,
+      "confidence": 0.97,
+      "is_blink": false
+    },
+    {
+      "timestamp": 24.469,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.5775,
+      "gaze_y": 0.4225,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 24.487,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.7254,
+      "gaze_y": 0.2746,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 24.52,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.8215,
+      "gaze_y": 0.1785,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 24.553,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.884,
+      "gaze_y": 0.116,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 24.602,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.9246,
+      "gaze_y": 0.0754,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 24.632,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.951,
+      "gaze_y": 0.049,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 24.663,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.9681,
+      "gaze_y": 0.0319,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 24.697,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.9793,
+      "gaze_y": 0.0207,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 24.731,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.9865,
+      "gaze_y": 0.0135,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 24.761,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.9912,
+      "gaze_y": 0.0088,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 24.792,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.9943,
+      "gaze_y": 0.0057,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 24.824,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.9963,
+      "gaze_y": 0.0037,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 24.858,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.9976,
+      "gaze_y": 0.0024,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 24.905,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.9984,
+      "gaze_y": 0.0016,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 24.937,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.999,
+      "gaze_y": 0.001,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 24.968,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.9993,
+      "gaze_y": 0.0007,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.003,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.9996,
+      "gaze_y": 0.0004,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.032,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.9997,
+      "gaze_y": 0.0003,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.065,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.9998,
+      "gaze_y": 0.0002,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.096,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.9999,
+      "gaze_y": 0.0001,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.127,
+      "zone": "OUTSIDE",
+      "gaze_x": 0.9999,
+      "gaze_y": 0.0001,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.16,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.21,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.241,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.273,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.305,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.337,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.368,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.402,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.433,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.465,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.512,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.544,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.578,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.609,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.643,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.673,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.704,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.736,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.768,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.815,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.849,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.88,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.912,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.946,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 25.976,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.008,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.04,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.072,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.121,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.154,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.185,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.217,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.249,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.281,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.312,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.345,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.376,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.41,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.457,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.488,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.521,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.552,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.585,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.616,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.648,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.68,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.712,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.761,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.792,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.824,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.856,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.888,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.92,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.952,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 26.985,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.985,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.016,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.994,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.064,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.996,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.097,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.987,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.129,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.989,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.16,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.977,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.192,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.969,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.223,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.998,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.255,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.973,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.289,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.971,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.323,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.956,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.369,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.952,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.401,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.957,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.433,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.954,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.464,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.962,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.496,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.97,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.529,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.946,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.561,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.96,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.593,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.971,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.623,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.974,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.672,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.962,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.704,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.97,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.737,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.975,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.768,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.974,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.8,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.98,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.832,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.997,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.864,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.978,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.897,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.96,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.93,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.971,
+      "is_blink": false
+    },
+    {
+      "timestamp": 27.977,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.972,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.008,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.966,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.04,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.991,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.071,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.976,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.104,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.967,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.136,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.98,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.169,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.984,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.201,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.976,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.233,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.976,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.28,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.973,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.313,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.989,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.345,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.996,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.378,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.972,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.409,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.993,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.441,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.989,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.473,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.504,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.985,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.536,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.981,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.569,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.988,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.616,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.997,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.65,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.98,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.68,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.989,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.713,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.976,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.745,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.981,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.776,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.973,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.809,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.974,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.84,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.94,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.872,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.913,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.921,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.926,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.952,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.973,
+      "is_blink": false
+    },
+    {
+      "timestamp": 28.985,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.016,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.048,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.081,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.113,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.144,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.177,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.224,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.256,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.288,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.32,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.354,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.781,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.384,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.744,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.418,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.854,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.448,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.963,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.48,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.529,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.56,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.591,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.624,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.656,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.689,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.721,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.753,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.785,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.833,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.864,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.896,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.929,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.96,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 29.992,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.025,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.057,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.088,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.136,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.169,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.201,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.232,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.265,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.297,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.329,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.36,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.392,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.441,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.474,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.504,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.534,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.566,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.602,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.954,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.632,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.98,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.659,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.694,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.722,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.77,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.802,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.833,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.866,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.898,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.93,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.963,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 30.995,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.027,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.073,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.106,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.137,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.17,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.201,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.235,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.266,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.298,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.331,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.378,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.41,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.443,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.475,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.507,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.538,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.571,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.603,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.64,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.69,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.72,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.753,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.778,
+      "zone": "UNKNOWN",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.818,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.835,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.848,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.679,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.881,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.864,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.913,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.724,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.946,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.676,
+      "is_blink": false
+    },
+    {
+      "timestamp": 31.993,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.742,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.025,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.745,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.057,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.747,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.089,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.768,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.121,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.739,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.155,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.756,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.185,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.869,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.218,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.25,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.2665,
+      "confidence": 0.982,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.296,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.1732,
+      "confidence": 0.981,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.329,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.1126,
+      "confidence": 0.887,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.36,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0732,
+      "confidence": 0.974,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.395,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0476,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.426,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0309,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.458,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0201,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.49,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0131,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.522,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0085,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.555,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0055,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.6,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0036,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.633,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0023,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.665,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0015,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.698,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.001,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.729,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0006,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.761,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0004,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.792,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0003,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.825,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0002,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.858,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0001,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.889,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0001,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.936,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 32.969,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.001,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.034,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.064,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.099,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.129,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.162,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.192,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.241,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.271,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.306,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.338,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.369,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.402,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.435,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.465,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.498,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.545,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.577,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.609,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.641,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.675,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.705,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.739,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.769,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.802,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.849,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.881,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.914,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.945,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 33.976,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.984,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.011,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.041,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.971,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.074,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.961,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.104,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.914,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.153,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.932,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.185,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.936,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.217,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.922,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.25,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.877,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.281,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.876,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.313,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.867,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.344,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.842,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.377,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.878,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.408,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.841,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.457,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.854,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.488,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.859,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.52,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.861,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.553,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.851,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.584,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.843,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.618,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.86,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.65,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.851,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.682,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.862,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.714,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.875,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.745,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.894,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.794,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.877,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.825,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.942,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.856,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.888,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.922,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.954,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 34.985,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.016,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.052,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.095,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.129,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.16,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.192,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.226,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.256,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.289,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.32,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.353,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.402,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.433,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.466,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.954,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.498,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.973,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.529,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.945,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.561,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.929,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.593,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.928,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.625,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.919,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.656,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.9,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.704,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.925,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.736,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.912,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.77,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.905,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.801,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.9,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.834,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.931,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.866,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.938,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.896,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.951,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.93,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 35.961,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.009,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.041,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.072,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.104,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.136,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.17,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.201,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.234,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.265,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.312,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.345,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.376,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.411,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.44,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.474,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.504,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.536,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.567,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.616,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.649,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.68,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.713,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.746,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.776,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.808,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.841,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.873,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.905,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.99,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.951,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 36.985,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.996,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.017,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.972,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.047,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.957,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.08,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.974,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.112,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.955,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.144,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.931,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.176,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.916,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.208,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.918,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.257,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.899,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.288,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.911,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.321,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.886,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.352,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.88,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.385,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.848,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.417,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.843,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.447,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.843,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.479,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.821,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.513,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.851,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.56,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.848,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.593,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.821,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.625,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.878,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.657,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.991,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.688,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.72,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.752,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.783,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.817,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.865,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.896,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.929,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.96,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 37.993,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.025,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.056,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.087,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.12,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.168,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.2,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.232,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.264,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.296,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.328,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.361,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.394,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.425,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.474,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.506,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.537,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.57,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.975,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.601,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.975,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.632,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.87,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.664,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.822,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.697,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.787,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.73,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.793,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.778,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.763,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.811,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.773,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.841,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.753,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.873,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.723,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.905,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.754,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.938,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.739,
+      "is_blink": false
+    },
+    {
+      "timestamp": 38.969,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.74,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.002,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.741,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.034,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.733,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.065,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.719,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.113,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.701,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.148,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.682,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.178,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.712,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.208,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.711,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.24,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.715,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.272,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.705,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.304,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.772,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.337,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.741,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.368,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.725,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.416,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.723,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.448,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.812,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.481,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.797,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.512,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.764,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.544,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.741,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.578,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.796,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.607,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.75,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.64,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.789,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.673,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.819,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.72,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.829,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.752,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.857,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.785,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.868,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.819,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.888,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.85,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.869,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.88,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.885,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.913,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.845,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.944,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.778,
+      "is_blink": false
+    },
+    {
+      "timestamp": 39.977,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.837,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.025,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.783,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.058,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.774,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.088,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.772,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.121,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.787,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.153,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.761,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.184,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.748,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.215,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.683,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.248,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.686,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.28,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.66,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.327,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.726,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.362,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.695,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.392,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.688,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.426,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.705,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.458,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.685,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.49,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.699,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.521,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.65,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.555,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.665,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.585,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.653,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.633,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.734,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.664,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.752,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.697,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.69,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.73,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.709,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.763,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.72,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.794,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.753,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.827,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.829,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.856,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.757,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.89,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.794,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.938,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.825,
+      "is_blink": false
+    },
+    {
+      "timestamp": 40.969,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.753,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.001,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.771,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.034,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.824,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.066,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.739,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.095,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.754,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.128,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.792,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.161,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.777,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.194,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.806,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.224,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.746,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.272,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.735,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.305,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.721,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.336,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.758,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.369,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.73,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.401,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.689,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.434,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.69,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.466,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.68,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.497,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.672,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.529,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.72,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.577,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.729,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.608,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.784,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.64,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.77,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.672,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.762,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.704,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.761,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.738,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.768,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.769,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.785,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.801,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.767,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.834,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.766,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.88,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.736,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.913,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.756,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.945,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.768,
+      "is_blink": false
+    },
+    {
+      "timestamp": 41.976,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.768,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.009,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.755,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.041,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.754,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.072,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.768,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.104,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.734,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.136,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.739,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.184,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.755,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.215,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.759,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.249,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.749,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.281,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.755,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.313,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.746,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.345,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.768,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.377,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.85,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.41,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.938,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.441,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.987,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.489,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.52,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.553,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.585,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.617,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.648,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.682,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.713,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.744,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.796,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.825,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.858,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.891,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.923,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.954,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.955,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.945,
+      "is_blink": false
+    },
+    {
+      "timestamp": 42.987,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.921,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.017,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.902,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.05,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.887,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.079,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.841,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.129,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.846,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.161,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.826,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.193,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.822,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.226,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.819,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.257,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.838,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.289,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.823,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.32,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.813,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.352,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.81,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.383,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.814,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.433,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.824,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.463,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.795,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.496,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.782,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.529,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.799,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.562,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.784,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.593,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.804,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.625,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.806,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.656,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.786,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.688,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.806,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.737,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.82,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.769,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.804,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.802,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.792,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.833,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.74,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.864,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.755,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.896,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.773,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.928,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.784,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.961,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.792,
+      "is_blink": false
+    },
+    {
+      "timestamp": 43.993,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.789,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.042,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.767,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.072,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.772,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.104,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.769,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.136,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.779,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.169,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.756,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.201,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.734,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.232,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.757,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.264,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.776,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.296,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.769,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.345,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.777,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.378,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.774,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.409,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.759,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.441,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.8,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.472,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.793,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.505,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.786,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.536,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.794,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.568,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.789,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.602,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.797,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.65,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.779,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.68,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.773,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.712,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.78,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.745,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.771,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.777,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.767,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.809,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.78,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.839,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.763,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.873,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.779,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.905,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.776,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.952,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.772,
+      "is_blink": false
+    },
+    {
+      "timestamp": 44.984,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.761,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.018,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.766,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.049,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.759,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.08,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.766,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.116,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.753,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.144,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.777,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.176,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.767,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.209,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.777,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.24,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.777,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.288,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.762,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.32,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.773,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.352,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.796,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.384,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.891,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.419,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.994,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.449,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.481,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.513,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.545,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.594,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.624,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.656,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.69,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.721,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.754,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.784,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.818,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.851,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.897,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.929,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.96,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 45.993,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.026,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.056,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.088,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.12,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.152,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.201,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.233,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.265,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.297,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.33,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.36,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.393,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.426,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.457,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.504,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.537,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.569,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.6,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.633,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.664,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.697,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.729,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.761,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.809,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.841,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.872,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.905,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.937,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 46.969,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.0,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.034,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.065,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.114,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.145,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.177,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.209,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.242,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.272,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.304,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.338,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.368,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.4,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.448,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.913,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.482,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.88,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.513,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.875,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.546,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.832,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.577,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.832,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.609,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.818,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.641,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.824,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.672,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.824,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.704,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.807,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.752,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.846,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.785,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.846,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.818,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.871,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.849,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.856,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.881,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.848,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.914,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.864,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.945,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.842,
+      "is_blink": false
+    },
+    {
+      "timestamp": 47.977,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.841,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.008,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.831,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.057,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.842,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.088,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.85,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.12,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.871,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.153,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.86,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.184,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.868,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.217,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.846,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.249,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.812,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.282,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.793,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.312,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.813,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.361,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.826,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.391,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.83,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.423,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.766,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.456,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.745,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.488,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.847,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.52,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.749,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.553,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.715,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.584,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.694,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.618,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.818,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.665,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.696,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.73,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.761,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.793,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.824,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.857,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.888,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.92,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.984,
+      "is_blink": false
+    },
+    {
+      "timestamp": 48.969,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.908,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.0,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.826,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.031,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.88,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.064,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.823,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.096,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.796,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.129,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.812,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.163,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.836,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.193,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.839,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.225,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.965,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.273,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.914,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.306,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.731,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.337,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.731,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.369,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.708,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.401,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.737,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.433,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.941,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.465,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.498,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.53,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.961,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.561,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.982,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.609,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.641,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.94,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.673,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.704,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.991,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.737,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.77,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.802,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.945,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.832,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.866,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.864,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.737,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.914,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.743,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.945,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.809,
+      "is_blink": false
+    },
+    {
+      "timestamp": 49.978,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.01,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.042,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.073,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.105,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.137,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.17,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.217,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.249,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.281,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.313,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.345,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.376,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.409,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.44,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.472,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.521,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.553,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.586,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.616,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.648,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.68,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.712,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.747,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.777,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.823,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.856,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.887,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.921,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.952,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 50.984,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.018,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.048,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.08,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.129,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.161,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.192,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.224,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.256,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.289,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.322,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.354,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.385,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.433,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.465,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.497,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.529,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 1.0,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.562,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.926,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.592,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.76,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.624,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.76,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.657,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.695,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.688,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.696,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.721,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.682,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.77,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.687,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.802,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.711,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.834,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.788,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.866,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.795,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.897,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.868,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.93,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.71,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.962,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.699,
+      "is_blink": false
+    },
+    {
+      "timestamp": 51.994,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.793,
+      "is_blink": false
+    },
+    {
+      "timestamp": 52.024,
+      "zone": "OUTSIDE",
+      "gaze_x": 1.0,
+      "gaze_y": 0.0,
+      "confidence": 0.754,
+      "is_blink": false
+    }
+  ]
+}
