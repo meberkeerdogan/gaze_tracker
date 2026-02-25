@@ -62,8 +62,8 @@ def parse_args() -> argparse.Namespace:
                    help="Skip auto-loading saved calibration")
     p.add_argument("--session",   default="",
                    help="Session name / label (used in log filename)")
-    p.add_argument("--fullscreen", action="store_true",
-                   help="Open window in fullscreen mode")
+    p.add_argument("--windowed", action="store_true",
+                   help="Open in a resizable window instead of fullscreen")
     return p.parse_args()
 
 
@@ -111,8 +111,9 @@ def main() -> None:
 
     # ── Window setup ──────────────────────────────────────────────────────
     cv2.namedWindow(WINDOW_TITLE, cv2.WINDOW_NORMAL)
-    cv2.resizeWindow(WINDOW_TITLE, DISPLAY_WIDTH, DISPLAY_HEIGHT)
-    if args.fullscreen:
+    if args.windowed:
+        cv2.resizeWindow(WINDOW_TITLE, DISPLAY_WIDTH, DISPLAY_HEIGHT)
+    else:
         cv2.setWindowProperty(WINDOW_TITLE,
                               cv2.WND_PROP_FULLSCREEN,
                               cv2.WINDOW_FULLSCREEN)
@@ -127,6 +128,13 @@ def main() -> None:
             print("  Calibration successful.")
         else:
             print("  Calibration skipped / aborted.")
+        # Restore fullscreen after calibration (calibration renders its own frames)
+        if not args.windowed:
+            cv2.setWindowProperty(WINDOW_TITLE,
+                                  cv2.WND_PROP_FULLSCREEN,
+                                  cv2.WINDOW_FULLSCREEN)
+        else:
+            cv2.resizeWindow(WINDOW_TITLE, DISPLAY_WIDTH, DISPLAY_HEIGHT)
 
     calib_status = gaze_estimator.is_calibrated
     print(f"  Calibration : {'LOADED' if calib_status else 'NONE (heuristic mode)'}")
@@ -197,8 +205,13 @@ def main() -> None:
                                     cockpit.get_background())
             ok = calibrator.run(cap, WINDOW_TITLE)
             print(f"  Calibration {'OK' if ok else 'aborted'}")
-            # Restore window size after calibration
-            cv2.resizeWindow(WINDOW_TITLE, DISPLAY_WIDTH, DISPLAY_HEIGHT)
+            # Restore fullscreen (or windowed) after calibration
+            if not args.windowed:
+                cv2.setWindowProperty(WINDOW_TITLE,
+                                      cv2.WND_PROP_FULLSCREEN,
+                                      cv2.WINDOW_FULLSCREEN)
+            else:
+                cv2.resizeWindow(WINDOW_TITLE, DISPLAY_WIDTH, DISPLAY_HEIGHT)
 
         elif key == ord("r"):              # R -> reset calibration
             gaze_estimator.reset_calibration()

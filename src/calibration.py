@@ -62,6 +62,8 @@ class Calibrator:
                 if not ret:
                     continue
 
+                # Must match the flip applied in main.py so features are consistent
+                cam_frame = cv2.flip(cam_frame, 1)
                 eye_data = self._tracker.process(cam_frame)
                 now      = time.time()
                 elapsed  = now - t_appear
@@ -90,10 +92,17 @@ class Calibrator:
                     break
 
             if frame_iris:
-                mean_ix = float(np.mean([p[0] for p in frame_iris]))
-                mean_iy = float(np.mean([p[1] for p in frame_iris]))
-                collected_iris.append((mean_ix, mean_iy))
-                collected_screen.append((tx_norm, ty_norm))
+                arr = np.array(frame_iris, dtype=np.float64)
+                # Outlier rejection: discard samples more than 1.5 std devs from mean
+                for axis in range(2):
+                    col  = arr[:, axis]
+                    mask = np.abs(col - col.mean()) <= 1.5 * (col.std() + 1e-9)
+                    arr  = arr[mask]
+                if len(arr) >= 3:
+                    med_ix = float(np.median(arr[:, 0]))
+                    med_iy = float(np.median(arr[:, 1]))
+                    collected_iris.append((med_ix, med_iy))
+                    collected_screen.append((tx_norm, ty_norm))
 
         # Need at least 4 points to fit the model
         if len(collected_iris) < 4:
@@ -193,11 +202,17 @@ class Calibrator:
     @staticmethod
     def _mean_iris(eye_data: EyeTrackingResult
                    ) -> Tuple[Optional[float], Optional[float]]:
+        """
+        Returns the same head-movement-invariant features used by GazeEstimator:
+          x = mean(-offset_x)       – lateral iris position relative to eye width
+          y = mean(iris_y_in_eye)   – iris vertical position within eye opening
+        Calibration data must use identical features to the inference pipeline.
+        """
         xs, ys = [], []
         for iris in (eye_data.right_iris, eye_data.left_iris):
             if iris is not None:
-                xs.append(float(iris.center_norm[0]))
-                ys.append(float(iris.center_norm[1]))
+                xs.append(float(iris.offset_x))   # pre-flipped frame: +offset_x = gaze right
+                ys.append(float(iris.iris_y_in_eye))
         if not xs:
             return None, None
         return float(np.mean(xs)), float(np.mean(ys))

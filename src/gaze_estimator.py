@@ -23,6 +23,7 @@ from src.config import (
     HEAD_POSE_3D,
     MAX_HEAD_YAW_DEG, MAX_HEAD_PITCH_DEG,
     IRIS_WEIGHT, GAZE_SMOOTH_ALPHA,
+    GAZE_DEADZONE, GAZE_MAX_JUMP,
     ZONE_OUTSIDE, ZONE_INSIDE, ZONE_UNKNOWN,
     OUTSIDE_Y_MAX, INSIDE_Y_MIN,
     CALIB_FILE,
@@ -94,16 +95,25 @@ class GazeEstimator:
                                               result.right_iris,
                                               result.left_iris)
 
-        # Clamp
+        # Clamp to valid range
         gaze_x = float(np.clip(gaze_x, 0.0, 1.0))
         gaze_y = float(np.clip(gaze_y, 0.0, 1.0))
 
+        # Velocity clamping: reject noise spikes larger than GAZE_MAX_JUMP
+        dx = float(np.clip(gaze_x - self._smooth_x, -GAZE_MAX_JUMP, GAZE_MAX_JUMP))
+        dy = float(np.clip(gaze_y - self._smooth_y, -GAZE_MAX_JUMP, GAZE_MAX_JUMP))
+
+        # Deadzone: suppress micro-jitter below threshold
+        target_x = self._smooth_x + (dx if abs(dx) >= GAZE_DEADZONE else 0.0)
+        target_y = self._smooth_y + (dy if abs(dy) >= GAZE_DEADZONE else 0.0)
+
         # Exponential moving average smoothing
-        self._smooth_x = GAZE_SMOOTH_ALPHA * self._smooth_x + (1 - GAZE_SMOOTH_ALPHA) * gaze_x
-        self._smooth_y = GAZE_SMOOTH_ALPHA * self._smooth_y + (1 - GAZE_SMOOTH_ALPHA) * gaze_y
+        self._smooth_x = GAZE_SMOOTH_ALPHA * self._smooth_x + (1 - GAZE_SMOOTH_ALPHA) * target_x
+        self._smooth_y = GAZE_SMOOTH_ALPHA * self._smooth_y + (1 - GAZE_SMOOTH_ALPHA) * target_y
 
         confidence = self._confidence(result)
-        zone = self._classify(self._smooth_x, self._smooth_y, confidence)
+        last_zone  = self._last_gaze.zone if self._last_gaze else ZONE_UNKNOWN
+        zone = self._classify(self._smooth_x, self._smooth_y, confidence, last_zone)
 
         gp = GazePoint(
             x=self._smooth_x, y=self._smooth_y,
@@ -167,12 +177,20 @@ class GazeEstimator:
     @staticmethod
     def _raw_iris_position(result: EyeTrackingResult
                             ) -> Tuple[Optional[float], Optional[float]]:
-        """Return mean normalised iris (x, y) in the camera image."""
+        """
+        Return head-movement-invariant iris features:
+          x = mean(-offset_x)       – lateral gaze relative to eye corners
+          y = mean(iris_y_in_eye)   – vertical position within eye opening
+        These are stable as the head translates/rotates, making calibration
+        much more robust than using raw camera-frame coordinates.
+        """
         xs, ys = [], []
         for iris in (result.right_iris, result.left_iris):
             if iris is not None:
-                xs.append(float(iris.center_norm[0]))
-                ys.append(float(iris.center_norm[1]))
+                # Frame is pre-flipped (mirror), so offset_x > 0 means iris is to the
+                # right in the image, which matches gaze going right — use +offset_x.
+                xs.append(float(iris.offset_x))
+                ys.append(float(iris.iris_y_in_eye))
         if not xs:
             return None, None
         return float(np.mean(xs)), float(np.mean(ys))
@@ -192,26 +210,35 @@ class GazeEstimator:
                    right_iris, left_iris) -> Tuple[float, float]:
         """
         Fallback without calibration:
-          - Head yaw  -> primary left/right estimate
-          - Head pitch -> primary up/down estimate
-          - Iris offset adds fine correction
+          - Head yaw   -> primary left/right estimate
+          - iris_y_in_eye -> primary up/down (more reliable than head pitch)
+          - Head pitch contributes 30% to vertical as a fallback when iris is unavailable
+          - Iris offset_x adds fine left/right correction
         """
-        # Camera is facing the person; looking right = negative yaw in OpenCV convention
-        # yaw > 0 -> head turned to viewer's left = person's right -> gaze right on screen
-        gaze_x = 0.5 + (yaw   / MAX_HEAD_YAW_DEG)   * 0.5
-        gaze_y = 0.5 - (pitch / MAX_HEAD_PITCH_DEG)  * 0.5
+        # Camera is facing the person; yaw > 0 -> head turned right -> gaze right
+        gaze_x = 0.5 + (yaw / MAX_HEAD_YAW_DEG) * 0.5
 
-        # Average iris fine-correction from both eyes
-        offsets_x, offsets_y = [], []
+        # Vertical: iris position within eye opening is the most reliable signal
+        # iris_y_in_eye ≈ 0.25 when looking up, 0.5 centre, 0.75 looking down
+        iris_y_vals = []
+        offsets_x   = []
         for iris in (right_iris, left_iris):
             if iris is not None:
-                # Mirror x: iris moves left in image when looking right
-                offsets_x.append(-iris.offset_x)
-                offsets_y.append( iris.offset_y)
+                iris_y_vals.append(iris.iris_y_in_eye)
+                offsets_x.append(iris.offset_x)   # frame is pre-flipped: +offset_x = gaze right
+
+        pose_y = 0.5 - (pitch / MAX_HEAD_PITCH_DEG) * 0.5
+
+        if iris_y_vals:
+            mean_iris_y = float(np.mean(iris_y_vals))
+            # Map typical range [0.25, 0.75] -> [0.0, 1.0] screen y
+            iris_gaze_y = float(np.clip((mean_iris_y - 0.25) / 0.50, 0.0, 1.0))
+            gaze_y = 0.70 * iris_gaze_y + 0.30 * pose_y
+        else:
+            gaze_y = pose_y
 
         if offsets_x:
             gaze_x += float(np.mean(offsets_x)) * IRIS_WEIGHT
-            gaze_y += float(np.mean(offsets_y)) * IRIS_WEIGHT
 
         return gaze_x, gaze_y
 
@@ -227,12 +254,17 @@ class GazeEstimator:
         return float(ear_score * (1.0 if iris_ok else 0.6))
 
     @staticmethod
-    def _classify(x: float, y: float, confidence: float) -> str:
+    def _classify(x: float, y: float, confidence: float,
+                  last_zone: str = "UNKNOWN") -> str:
         if confidence < 0.15:
             return ZONE_UNKNOWN
         if y <= OUTSIDE_Y_MAX:
             return ZONE_OUTSIDE
         if y >= INSIDE_Y_MIN:
             return ZONE_INSIDE
-        # Glareshield dead-band -> inherit last zone (return UNKNOWN for now)
+        # Dead-band between OUTSIDE_Y_MAX and INSIDE_Y_MIN: apply hysteresis.
+        # Inherit the previous clear zone so that slight drift at the boundary
+        # doesn't instantly flip to UNKNOWN and cause the cross to "stick".
+        if last_zone in (ZONE_OUTSIDE, ZONE_INSIDE):
+            return last_zone
         return ZONE_UNKNOWN

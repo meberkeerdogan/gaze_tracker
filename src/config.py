@@ -38,6 +38,12 @@ LEFT_EYE_OUTER  = 263
 RIGHT_EAR_PTS = [33,  160, 158, 133, 153, 144]
 LEFT_EAR_PTS  = [263, 387, 385, 362, 373, 380]
 
+# Eyelid landmarks for iris-in-eye vertical position computation
+RIGHT_EYE_TOP_LID = [160, 158]   # upper eyelid (right eye)
+RIGHT_EYE_BOT_LID = [153, 144]   # lower eyelid (right eye)
+LEFT_EYE_TOP_LID  = [387, 385]   # upper eyelid (left eye)
+LEFT_EYE_BOT_LID  = [373, 380]   # lower eyelid (left eye)
+
 # Head-pose estimation – 6 stable landmarks
 HEAD_POSE_IDS = [1, 152, 33, 263, 61, 291]
 HEAD_POSE_3D  = np.array([
@@ -53,32 +59,38 @@ HEAD_POSE_3D  = np.array([
 BLINK_EAR_THRESHOLD = 0.18   # EAR < threshold -> blink, skip recording
 MAX_HEAD_YAW_DEG    = 40.0   # ±40° yaw maps to screen x 0..1
 MAX_HEAD_PITCH_DEG  = 30.0   # ±30° pitch maps to screen y 0..1
-IRIS_WEIGHT         = 0.35   # Iris fine-correction contribution
-GAZE_SMOOTH_ALPHA   = 0.65   # EMA alpha (higher = more smoothing / lag)
+IRIS_WEIGHT         = 0.35   # Iris fine-correction contribution (heuristic x-axis)
+GAZE_SMOOTH_ALPHA   = 0.82   # EMA alpha (higher = more smoothing / lag)
+GAZE_DEADZONE       = 0.022  # Minimum movement before smoothed position updates
+GAZE_MAX_JUMP       = 0.09   # Maximum single-frame delta (noise spike rejection)
+MEDIAPIPE_MIN_CONF  = 0.35   # MediaPipe detection/tracking confidence threshold
 
 # ─── Zone Classification ───────────────────────────────────────────────────────
 ZONE_OUTSIDE = "OUTSIDE"
 ZONE_INSIDE  = "INSIDE"
 ZONE_UNKNOWN = "UNKNOWN"
 
-# Normalised gaze-y thresholds
-OUTSIDE_Y_MAX = PANEL_START_NORM - GLARESHIELD_NORM   # ≈ 0.54
-INSIDE_Y_MIN  = PANEL_START_NORM                       # ≈ 0.58
+# Normalised gaze-y thresholds for zone classification.
+# Deliberately wider than the physical glareshield gap: webcam iris tracking
+# has limited vertical range, so the threshold must account for that.
+# (The cockpit visual layout is controlled by PANEL_START_NORM above, not here.)
+OUTSIDE_Y_MAX = 0.57   # gaze_y < this  -> OUTSIDE  (was tied to 0.54)
+INSIDE_Y_MIN  = 0.62   # gaze_y > this  -> INSIDE   (was tied to 0.58)
 
 # ─── Calibration ──────────────────────────────────────────────────────────────
 CALIB_POINTS = [
-    (0.50, 0.28),   # Centre (windshield area)
+    (0.50, 0.50),   # Centre – right at zone boundary, most critical point
+    (0.50, 0.10),   # Top-centre    (windshield)
+    (0.50, 0.82),   # Bottom-centre (instrument panel)
     (0.10, 0.10),   # Top-left
     (0.90, 0.10),   # Top-right
     (0.10, 0.82),   # Bottom-left
     (0.90, 0.82),   # Bottom-right
-    (0.50, 0.82),   # Bottom-centre (panel)
-    (0.10, 0.28),   # Middle-left
-    (0.90, 0.28),   # Middle-right
-    (0.50, 0.82),   # Repeat bottom-centre for stability
+    (0.10, 0.50),   # Middle-left   (zone boundary)
+    (0.90, 0.50),   # Middle-right  (zone boundary)
 ]
-CALIB_DWELL_SEC  = 1.5    # Collect data for this long per point
-CALIB_SETTLE_SEC = 0.4    # Ignore frames right after dot appears
+CALIB_DWELL_SEC  = 3.0    # Collect data for this long per point
+CALIB_SETTLE_SEC = 0.7    # Ignore frames right after dot appears
 CALIB_DOT_RADIUS = 18
 CALIB_FILE       = "logs/calibration.npz"
 

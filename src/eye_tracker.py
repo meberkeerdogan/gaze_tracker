@@ -27,8 +27,11 @@ from src.config import (
     RIGHT_EYE_OUTER, RIGHT_EYE_INNER,
     LEFT_EYE_INNER,  LEFT_EYE_OUTER,
     RIGHT_EAR_PTS, LEFT_EAR_PTS,
+    RIGHT_EYE_TOP_LID, RIGHT_EYE_BOT_LID,
+    LEFT_EYE_TOP_LID,  LEFT_EYE_BOT_LID,
     HEAD_POSE_IDS,
     BLINK_EAR_THRESHOLD,
+    MEDIAPIPE_MIN_CONF,
 )
 
 # ── Model download ────────────────────────────────────────────────────────────
@@ -55,13 +58,14 @@ def _ensure_model() -> str:
 @dataclass
 class IrisInfo:
     """Iris position data for one eye."""
-    center_norm: np.ndarray     # Normalised (x, y) in camera image [0-1]
-    center_px:   np.ndarray     # Pixel (x, y)
-    outer_px:    np.ndarray     # Outer corner pixel (lateral)
-    inner_px:    np.ndarray     # Inner corner pixel (medial, near nose)
-    eye_width:   float          # Pixel distance between corners
-    offset_x:    float          # Iris x offset from eye centre / eye_width
-    offset_y:    float          # Iris y offset from eye centre / eye_width
+    center_norm:   np.ndarray   # Normalised (x, y) in camera image [0-1]
+    center_px:     np.ndarray   # Pixel (x, y)
+    outer_px:      np.ndarray   # Outer corner pixel (lateral)
+    inner_px:      np.ndarray   # Inner corner pixel (medial, near nose)
+    eye_width:     float        # Pixel distance between corners
+    offset_x:      float        # Iris x offset from eye centre / eye_width
+    offset_y:      float        # Iris y offset from eye centre / eye_width
+    iris_y_in_eye: float        # Iris vertical position within eye opening (0=top, 0.5=centre, 1=bottom)
 
 
 @dataclass
@@ -92,9 +96,9 @@ class EyeTracker:
             output_face_blendshapes=False,
             output_facial_transformation_matrixes=False,
             num_faces=1,
-            min_face_detection_confidence=0.5,
-            min_face_presence_confidence=0.5,
-            min_tracking_confidence=0.5,
+            min_face_detection_confidence=MEDIAPIPE_MIN_CONF,
+            min_face_presence_confidence=MEDIAPIPE_MIN_CONF,
+            min_tracking_confidence=MEDIAPIPE_MIN_CONF,
         )
         self._landmarker = tasks_vision.FaceLandmarker.create_from_options(options)
 
@@ -120,9 +124,11 @@ class EyeTracker:
 
         # Iris data
         result.right_iris = self._iris_info(
-            lm, RIGHT_IRIS, RIGHT_EYE_OUTER, RIGHT_EYE_INNER, w, h)
+            lm, RIGHT_IRIS, RIGHT_EYE_OUTER, RIGHT_EYE_INNER,
+            RIGHT_EYE_TOP_LID, RIGHT_EYE_BOT_LID, w, h)
         result.left_iris  = self._iris_info(
-            lm, LEFT_IRIS,  LEFT_EYE_OUTER,  LEFT_EYE_INNER,  w, h)
+            lm, LEFT_IRIS,  LEFT_EYE_OUTER,  LEFT_EYE_INNER,
+            LEFT_EYE_TOP_LID,  LEFT_EYE_BOT_LID,  w, h)
 
         # Eye Aspect Ratio (blink detection)
         result.right_ear   = self._ear(lm, RIGHT_EAR_PTS, w, h)
@@ -197,6 +203,7 @@ class EyeTracker:
     @staticmethod
     def _iris_info(lm: np.ndarray, iris_ids: List[int],
                    outer_id: int, inner_id: int,
+                   top_lid_ids: List[int], bot_lid_ids: List[int],
                    w: int, h: int) -> IrisInfo:
         iris_pts_norm = lm[iris_ids]
         centre_norm   = iris_pts_norm[:, :2].mean(axis=0)
@@ -211,6 +218,14 @@ class EyeTracker:
         offset_x = float((centre_px[0] - eye_centre[0]) / eye_width)
         offset_y = float((centre_px[1] - eye_centre[1]) / (eye_width * 0.6 + 1e-6))
 
+        # Iris vertical position within the eye opening (0=top lid, 1=bottom lid).
+        # Clamp minimum eye_h to avoid division blowing up when the eye is barely open
+        # or when noisy landmark detection makes top/bottom lids almost overlap.
+        top_y = float(np.mean([lm[i][1] for i in top_lid_ids]))
+        bot_y = float(np.mean([lm[i][1] for i in bot_lid_ids]))
+        eye_h = max(bot_y - top_y, 0.012) + 1e-6   # 0.012 ≈ min reliable opening
+        iris_y_in_eye = float(np.clip((centre_norm[1] - top_y) / eye_h, 0.0, 1.0))
+
         return IrisInfo(
             center_norm=centre_norm,
             center_px=centre_px,
@@ -219,6 +234,7 @@ class EyeTracker:
             eye_width=eye_width,
             offset_x=offset_x,
             offset_y=offset_y,
+            iris_y_in_eye=iris_y_in_eye,
         )
 
     @staticmethod
