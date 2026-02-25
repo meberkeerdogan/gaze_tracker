@@ -7,10 +7,12 @@ A real-time eye-tracking application that measures how much time a pilot spends 
 ## Features
 
 - **Real-time iris tracking** via MediaPipe Face Landmarker (no special hardware – works with any webcam)
+- **Fullscreen by default** – opens maximised; use `--windowed` for a resizable window
 - **Two operating modes**
   - `debug` – live gaze dot, zone highlights, camera inset, and HUD stats visible on screen
   - `test` – clean cockpit view with no visual feedback; full debrief shown after the session
 - **Interactive 9-point calibration** for accurate screen-gaze mapping (optional but recommended)
+- **Head-movement-invariant gaze features** – vertical gaze uses iris position within the eye opening (`iris_y_in_eye`) rather than raw camera coordinates, improving accuracy as the head moves
 - **Blink detection** using Eye Aspect Ratio (EAR) – blinks are excluded from gaze data
 - **Head-pose estimation** (yaw + pitch via solvePnP) combined with iris offset for gaze direction
 - **Session recording** – every gaze event saved to a timestamped JSON file in `logs/`
@@ -57,7 +59,7 @@ source venv/Scripts/activate   # Windows (Git Bash / MINGW)
 ## Usage
 
 ```bash
-# Debug mode – see gaze dot and camera feed in real time
+# Debug mode – see gaze dot and camera feed in real time (fullscreen)
 python src/main.py --mode debug
 
 # Test mode – clean cockpit, debrief shown after session ends
@@ -65,6 +67,9 @@ python src/main.py --mode test
 
 # Run calibration before the session (recommended for best accuracy)
 python src/main.py --mode test --calibrate
+
+# Open in a resizable window instead of fullscreen
+python src/main.py --windowed
 
 # Use a different camera
 python src/main.py --camera 1
@@ -96,9 +101,12 @@ python src/main.py --help
 Calibration maps raw iris positions to screen coordinates using a 9-point polynomial fit. Without calibration the system falls back to a head-pose heuristic (less accurate but functional).
 
 **How it works:**
-1. Press `C` at startup or pass `--calibrate` flag
-2. A dot appears at each of the 9 screen positions – look directly at it and hold still
-3. After all points are collected the model is saved to `logs/calibration.npz` and loaded automatically on future runs
+1. Press `C` during the session or pass `--calibrate` at startup
+2. A dot appears at each of the 9 screen positions – look directly at it and hold still for ~3 seconds
+3. The system waits 0.7 s for your eyes to settle, then collects data; outliers (>1.5 std dev) are rejected and the median is taken per point
+4. After all points are collected the model is saved to `logs/calibration.npz` and loaded automatically on future runs
+
+**Important:** the calibration window captures and flips the camera frame the same way the main tracker does, ensuring left/right direction is always consistent.
 
 ---
 
@@ -130,14 +138,17 @@ The cockpit window is divided into two zones based on the normalised vertical ga
 
 ```
 ┌──────────────────────────────────────┐
-│                                      │  ← OUTSIDE COCKPIT
-│         WINDSHIELD / SKY             │    (gaze_y < 0.54)
+│                                      │  <- OUTSIDE COCKPIT
+│         WINDSHIELD / SKY             │    (gaze_y < 0.57)
 │                                      │
-├──────────────────────────────────────┤  ← glareshield dead-band
-│  PFD  │  ND  │  ENG  │  SYS  │ MCDU │  ← INSIDE COCKPIT
-│                                      │    (gaze_y > 0.58)
+├──────────────────────────────────────┤  <- glareshield dead-band (0.57-0.62)
+│  PFD  │  ND  │  ENG  │  SYS  │ MCDU │  <- INSIDE COCKPIT
+│                                      │    (gaze_y > 0.62)
 └──────────────────────────────────────┘
 ```
+
+Within the dead-band, the previous clear zone is held (hysteresis) to prevent flickering
+when the pilot's gaze crosses the boundary with small head movements.
 
 Zone boundaries and all other tunable values live in `src/config.py`.
 
@@ -174,7 +185,8 @@ Each session is saved as `logs/session_<timestamp>.json`:
 ## Accuracy Notes
 
 - **With calibration** – gaze estimation is accurate to roughly ±3–5 % of screen width under normal lighting and stable head position.
-- **Without calibration** – heuristic mode uses head yaw/pitch + iris offset; usable for zone classification but less spatially precise.
+- **Without calibration** – heuristic mode uses head yaw/pitch + `iris_y_in_eye` for vertical and iris offset_x for horizontal; usable for zone classification but less spatially precise.
+- **Zone hysteresis** – the dead-band between OUTSIDE and INSIDE zones uses the previous zone to avoid rapid flicker when gaze is near the boundary.
 - **Lighting** – avoid strong backlighting (window behind the pilot). A front-facing desk lamp significantly improves tracking reliability.
 - **Camera placement** – mount the webcam at the top-centre of the display, as close to eye level as possible.
 

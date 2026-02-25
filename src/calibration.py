@@ -13,7 +13,7 @@ Usage (called from main.py):
 from __future__ import annotations
 
 import time
-from typing import List, Tuple, Optional
+from typing import List, Optional, Tuple
 
 import cv2
 import numpy as np

@@ -117,14 +117,20 @@ All gaze positions, zone thresholds, and calibration points are stored normalise
 `y=0` is top of screen, `y=1` is bottom.
 Convert to pixels only at draw time: `px = int(norm * dimension)`.
 
-### 4. Camera frame must be flipped
+### 4. Camera frame must be flipped — in BOTH main.py and calibration.py
 
 In `main.py` the frame is flipped horizontally before processing:
 ```python
 cam_frame = cv2.flip(cam_frame, 1)
 ```
-This corrects the mirror effect so iris movements map correctly to screen direction.
-Do not remove this flip.
+`calibration.py`'s inner capture loop **also flips** before calling `self._tracker.process()`:
+```python
+cam_frame = cv2.flip(cam_frame, 1)   # must match main.py
+eye_data  = self._tracker.process(cam_frame)
+```
+Both must use identical pre-processing. If calibration collects on a non-flipped frame
+while inference uses a flipped frame, the iris offset_x sign is reversed and the
+calibrated model will invert left/right gaze direction.
 
 ### 5. No Unicode in print statements
 
@@ -154,14 +160,19 @@ Draw the face contour manually using a list of landmark indices instead.
 ## Zone Classification
 
 ```
-y < 0.54   -> ZONE_OUTSIDE  ("OUTSIDE")
-0.54-0.58  -> ZONE_UNKNOWN  (glareshield dead-band)
-y > 0.58   -> ZONE_INSIDE   ("INSIDE")
+y < 0.57   -> ZONE_OUTSIDE  ("OUTSIDE")
+0.57-0.62  -> ZONE_UNKNOWN  (glareshield dead-band, hysteresis applied)
+y > 0.62   -> ZONE_INSIDE   ("INSIDE")
 ```
 
-Controlled by `OUTSIDE_Y_MAX = 0.54` and `INSIDE_Y_MIN = 0.58` in `config.py`.
-`PANEL_START_NORM = 0.58` also drives the cockpit layout drawing.
-Change `PANEL_START_NORM` and the zone boundaries update automatically.
+Controlled by `OUTSIDE_Y_MAX = 0.57` and `INSIDE_Y_MIN = 0.62` in `config.py`.
+These are **decoupled** from the cockpit visual layout — `PANEL_START_NORM = 0.58` still
+drives where the instrument panel is drawn, but zone detection boundaries are tuned
+independently to account for webcam iris tracking limitations.
+
+**Hysteresis:** when gaze_y is in the dead-band (0.57–0.62), `_classify()` inherits the
+previous clear zone (OUTSIDE or INSIDE) rather than snapping to UNKNOWN. This prevents
+the gaze cross from sticking at the boundary during small head movements.
 
 ---
 
@@ -175,6 +186,10 @@ Change `PANEL_START_NORM` and the zone boundaries update automatically.
 | `RIGHT_EYE_INNER` | 133 | Right eye medial corner (near nose) |
 | `LEFT_EYE_INNER` | 362 | Left eye medial corner |
 | `LEFT_EYE_OUTER` | 263 | Left eye lateral corner |
+| `RIGHT_EYE_TOP_LID` | 160,158 | Right upper eyelid (used to compute iris_y_in_eye) |
+| `RIGHT_EYE_BOT_LID` | 153,144 | Right lower eyelid |
+| `LEFT_EYE_TOP_LID` | 387,385 | Left upper eyelid |
+| `LEFT_EYE_BOT_LID` | 373,380 | Left lower eyelid |
 | `HEAD_POSE_IDS` | 1,152,33,263,61,291 | Nose, chin, eye corners, mouth corners (for solvePnP) |
 
 ---
@@ -189,15 +204,28 @@ screen_y  = dot(coef_y, features)
 ```
 Calibration file: `logs/calibration.npz` — loaded automatically at startup.
 
-**Uncalibrated (fallback):** head pose + iris offset heuristic
+**Uncalibrated (fallback):** head pose + iris heuristic
 ```
-gaze_x = 0.5 + (yaw_deg   / 40.0) * 0.5
-gaze_y = 0.5 - (pitch_deg / 30.0) * 0.5
-gaze_x += mean(-iris.offset_x) * 0.35   # note: x is negated (mirror)
-gaze_y += mean( iris.offset_y) * 0.35
-```
+gaze_x = 0.5 + (yaw_deg / 40.0) * 0.5
+gaze_x += mean(+iris.offset_x) * 0.35   # frame is pre-flipped: +offset_x = gaze right
 
-EMA smoothing applied to both: `alpha = 0.65` (configurable via `GAZE_SMOOTH_ALPHA`).
+pose_y     = 0.5 - (pitch_deg / 30.0) * 0.5
+iris_gaze_y = clip((mean(iris_y_in_eye) - 0.25) / 0.50, 0, 1)  # maps [0.25,0.75] -> [0,1]
+gaze_y     = 0.70 * iris_gaze_y + 0.30 * pose_y
+```
+`iris_y_in_eye` is the iris centre position within the eye opening (0 = top lid, 0.5 = centre,
+1 = bottom lid). It is more reliable than raw camera-frame y for vertical gaze.
+
+**Smoothing pipeline** (applied every frame after raw gaze is computed):
+```
+dx = clip(raw_x - smooth_x, -GAZE_MAX_JUMP, +GAZE_MAX_JUMP)   # velocity clamp
+dy = clip(raw_y - smooth_y, -GAZE_MAX_JUMP, +GAZE_MAX_JUMP)
+if abs(dx) < GAZE_DEADZONE: dx = 0   # suppress micro-jitter
+if abs(dy) < GAZE_DEADZONE: dy = 0
+smooth_x = GAZE_SMOOTH_ALPHA * smooth_x + (1 - GAZE_SMOOTH_ALPHA) * (smooth_x + dx)
+smooth_y = GAZE_SMOOTH_ALPHA * smooth_y + (1 - GAZE_SMOOTH_ALPHA) * (smooth_y + dy)
+```
+Key constants: `GAZE_SMOOTH_ALPHA = 0.82`, `GAZE_DEADZONE = 0.022`, `GAZE_MAX_JUMP = 0.09`.
 
 ---
 
@@ -220,7 +248,7 @@ The in-progress zone streak is included in stats even before it closes.
 # Activate venv (Git Bash on Windows)
 source venv/Scripts/activate
 
-# Debug mode (shows gaze dot + camera inset)
+# Debug mode (shows gaze dot + camera inset) – opens fullscreen by default
 python src/main.py --mode debug
 
 # Test mode (clean cockpit, debrief shown at end)
@@ -237,6 +265,9 @@ python src/main.py --camera 1
 
 # Named session
 python src/main.py --session "flight_01"
+
+# Open in a resizable window instead of fullscreen
+python src/main.py --windowed
 ```
 
 **Keyboard shortcuts at runtime:**
@@ -293,12 +324,14 @@ print('Render OK:', bg.shape)
 
 | What you want to change | File | What to edit |
 |------------------------|------|--------------|
-| Zone boundaries | `config.py` | `PANEL_START_NORM`, `OUTSIDE_Y_MAX`, `INSIDE_Y_MIN` |
+| Zone detect boundaries | `config.py` | `OUTSIDE_Y_MAX`, `INSIDE_Y_MIN` (decoupled from cockpit layout) |
+| Cockpit panel position | `config.py` | `PANEL_START_NORM` (visual layout only) |
 | Display resolution | `config.py` | `DISPLAY_WIDTH`, `DISPLAY_HEIGHT` |
 | Camera device | `config.py` | `DEFAULT_CAMERA_INDEX` |
 | Blink sensitivity | `config.py` | `BLINK_EAR_THRESHOLD` |
 | Gaze smoothing | `config.py` | `GAZE_SMOOTH_ALPHA` |
-| Calibration timing | `config.py` | `CALIB_DWELL_SEC`, `CALIB_SETTLE_SEC` |
+| Jitter suppression | `config.py` | `GAZE_DEADZONE`, `GAZE_MAX_JUMP` |
+| Calibration timing | `config.py` | `CALIB_DWELL_SEC` (3.0 s), `CALIB_SETTLE_SEC` (0.7 s) |
 | Calibration points | `config.py` | `CALIB_POINTS` list |
 | Cockpit visual layout | `cockpit_display.py` | `_build_cockpit()` |
 | Gaze-to-zone logic | `gaze_estimator.py` | `_classify()` |

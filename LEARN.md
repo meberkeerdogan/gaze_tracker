@@ -341,11 +341,15 @@ EMA formula:
 smoothed = alpha × previous_smoothed + (1 - alpha) × new_raw_value
 ```
 
-With `alpha = 0.65` (the value used here):
-- 65% of the output is the previous value (memory)
-- 35% is the new measurement (responsiveness)
+With `alpha = 0.82` (the value used here):
+- 82% of the output is the previous value (memory)
+- 18% is the new measurement (responsiveness)
 
 Higher alpha = smoother but more laggy. Lower alpha = more responsive but jittery.
+
+Two additional filters are applied on top of EMA to handle noisy cameras:
+- **Deadzone** (`GAZE_DEADZONE = 0.022`): movements smaller than 2.2% of screen width are ignored completely, suppressing micro-jitter.
+- **Velocity clamp** (`GAZE_MAX_JUMP = 0.09`): a single frame cannot move the gaze more than 9% of screen width, rejecting noise spikes from momentary landmark detection errors.
 
 ### 4.7 Zone Classification
 
@@ -354,18 +358,24 @@ After smoothing, the gaze point `(x, y)` is compared to fixed thresholds:
 ```
 y = 0.0  (top of screen)
   |
-  |  y < 0.54  →  OUTSIDE COCKPIT  (windshield / sky area)
+  |  y < 0.57  →  OUTSIDE COCKPIT  (windshield / sky area)
   |
-  |  0.54 < y < 0.58  →  UNKNOWN  (glareshield dead-band)
+  |  0.57 < y < 0.62  →  UNKNOWN  (dead-band with hysteresis)
   |
-  |  y > 0.58  →  INSIDE COCKPIT  (instrument panel)
+  |  y > 0.62  →  INSIDE COCKPIT  (instrument panel)
   |
 y = 1.0  (bottom of screen)
 ```
 
-These thresholds are `OUTSIDE_Y_MAX = 0.54` and `INSIDE_Y_MIN = 0.58` in `config.py`.
-The small gap between them corresponds to the glareshield — the dark bar between the
-windshield and the instruments — where gaze classification is ambiguous.
+These thresholds are `OUTSIDE_Y_MAX = 0.57` and `INSIDE_Y_MIN = 0.62` in `config.py`.
+They are deliberately wider than the physical glareshield gap: webcam iris tracking has
+a limited vertical range, so the classification zone must be wider to stay reliable.
+The cockpit visual layout (controlled by `PANEL_START_NORM = 0.58`) is separate and
+unchanged — only the gaze zone detection uses these values.
+
+**Hysteresis:** when gaze_y falls in the dead-band, the system inherits the previous
+confirmed zone rather than switching to UNKNOWN. This prevents the gaze from flickering
+at the boundary when the tracker wavers slightly at the zone edge.
 
 ### 4.8 Normalised Coordinates
 
@@ -451,13 +461,16 @@ face/eye data. It knows nothing about gaze direction or zones.
 ```python
 @dataclass
 class IrisInfo:
-    center_norm: np.ndarray  # iris centre in normalised image coords (x,y)
-    center_px:   np.ndarray  # iris centre in pixels
-    outer_px:    np.ndarray  # outer eye corner in pixels
-    inner_px:    np.ndarray  # inner eye corner in pixels
-    eye_width:   float       # distance between corners in pixels
-    offset_x:    float       # how far right iris is from eye centre (-0.5 to +0.5)
-    offset_y:    float       # how far down iris is from eye centre
+    center_norm:   np.ndarray  # iris centre in normalised image coords (x,y)
+    center_px:     np.ndarray  # iris centre in pixels
+    outer_px:      np.ndarray  # outer eye corner in pixels
+    inner_px:      np.ndarray  # inner eye corner in pixels
+    eye_width:     float       # distance between corners in pixels
+    offset_x:      float       # how far right iris is from eye centre (-0.5 to +0.5)
+    offset_y:      float       # how far down iris is from eye centre
+    iris_y_in_eye: float       # iris vertical position within the eye opening
+                               # 0.0 = at top eyelid, 0.5 = centred, 1.0 = at bottom lid
+                               # used for vertical gaze estimation (more reliable than offset_y)
 ```
 
 ```python
@@ -488,10 +501,10 @@ The model is saved to `assets/face_landmarker.task`.
 ```python
 options = tasks_vision.FaceLandmarkerOptions(
     base_options=tasks_python.BaseOptions(model_asset_path=model_path),
-    num_faces=1,                       # only track one face
-    min_face_detection_confidence=0.5, # 50% confidence needed to detect
-    min_face_presence_confidence=0.5,  # 50% confidence needed to keep tracking
-    min_tracking_confidence=0.5,       # 50% confidence to continue tracking
+    num_faces=1,                                    # only track one face
+    min_face_detection_confidence=MEDIAPIPE_MIN_CONF,  # 0.35 – lower threshold
+    min_face_presence_confidence=MEDIAPIPE_MIN_CONF,   # allows detection further
+    min_tracking_confidence=MEDIAPIPE_MIN_CONF,        # from the camera
 )
 self._landmarker = tasks_vision.FaceLandmarker.create_from_options(options)
 ```
@@ -504,11 +517,13 @@ self._landmarker = tasks_vision.FaceLandmarker.create_from_options(options)
 5. Call helper methods to extract iris info, EAR, head-pose points
 6. Return `EyeTrackingResult`
 
-`_iris_info(lm, iris_ids, outer_id, inner_id, w, h)`: Static helper.
+`_iris_info(lm, iris_ids, outer_id, inner_id, top_lid_ids, bot_lid_ids, w, h)`: Static helper.
 - Takes the full 478-landmark array
 - Selects the 5 iris landmarks and averages them to get the iris centre
-- Selects the two eye corner landmarks
-- Computes `offset_x` and `offset_y` (how displaced the iris is from the eye centre)
+- Selects the two eye corner landmarks and computes `offset_x` / `offset_y`
+- Selects the upper and lower eyelid landmarks and computes `iris_y_in_eye`:
+  `iris_y_in_eye = (iris_center_y - top_lid_y) / (bot_lid_y - top_lid_y)`
+  A minimum eye height of 0.012 (normalised) is enforced to prevent division blowing up when the eye is barely open or landmark detection is noisy.
 
 `_ear(lm, ids, w, h)`: Static helper.
 - Takes 6 landmark indices forming the eye outline
@@ -552,13 +567,16 @@ calibration file from `logs/calibration.npz` automatically.
 1. No face? → return last known position with UNKNOWN zone
 2. Blinking? → return last gaze point with is_blink=True
 3. Compute head pose (yaw, pitch) via _head_pose()
-4. Get raw iris position via _raw_iris_position()
+4. Get head-movement-invariant iris features via _raw_iris_position()
+   returns (+offset_x, iris_y_in_eye) — NOT raw image coordinates
 5. If calibrated → map through polynomial (_apply_calibration)
    else           → use heuristic formula (_heuristic)
 6. Clamp result to [0,1]
-7. Apply EMA smoothing
-8. Classify zone (_classify)
-9. Return GazePoint
+7. Velocity clamp: limit single-frame delta to GAZE_MAX_JUMP
+8. Deadzone: ignore movements smaller than GAZE_DEADZONE
+9. Apply EMA smoothing
+10. Classify zone (_classify) passing previous zone for hysteresis
+11. Return GazePoint
 ```
 
 `_head_pose(result)` — uses `cv2.solvePnP`:
@@ -573,14 +591,26 @@ calibration file from `logs/calibration.npz` automatically.
 # Head yaw is the primary signal for left/right gaze
 gaze_x = 0.5 + (yaw / MAX_HEAD_YAW_DEG) * 0.5
 
-# Head pitch is the primary signal for up/down gaze
-gaze_y = 0.5 - (pitch / MAX_HEAD_PITCH_DEG) * 0.5
+# iris_y_in_eye is the primary vertical signal (70%) – more reliable than head pitch
+# Maps the typical range [0.25, 0.75] → [0.0, 1.0] on screen
+iris_gaze_y = clip((mean_iris_y - 0.25) / 0.50, 0, 1)
+pose_y      = 0.5 - (pitch / MAX_HEAD_PITCH_DEG) * 0.5
+gaze_y      = 0.70 * iris_gaze_y + 0.30 * pose_y
 
-# Iris offset adds fine correction
-# x is negated because iris moves LEFT in image when looking RIGHT (mirror effect)
-gaze_x += mean(-iris.offset_x) * IRIS_WEIGHT
-gaze_y += mean( iris.offset_y) * IRIS_WEIGHT
+# iris offset_x adds fine left/right correction
+# Frame is pre-flipped (mirror), so +offset_x means iris is right = gaze right
+gaze_x += mean(+iris.offset_x) * IRIS_WEIGHT
 ```
+
+**Why `iris_y_in_eye` for vertical instead of head pitch or `offset_y`:**
+Head pitch alone is unreliable for small vertical angles (looking slightly up at the
+windshield vs. looking at instruments). `iris_y_in_eye` directly measures where the
+iris sits between the eyelids, which is a much more sensitive and direct signal.
+
+**Why `+offset_x` (not negated):**
+The camera frame is flipped horizontally in `main.py` before any processing. In this
+mirrored image, when you look right, the iris moves right, so `offset_x > 0`. Using
+`+offset_x` therefore correctly pushes the gaze estimate to the right.
 
 `_apply_calibration(iris_x, iris_y)` — with calibration:
 ```python
@@ -593,11 +623,13 @@ screen_y = dot(coef_y, features)
 - Low EAR (eye partly closed) → lower confidence
 - If one iris is missing → 60% of normal confidence
 
-`_classify(x, y, confidence)`: Returns zone name.
+`_classify(x, y, confidence, last_zone)`: Returns zone name.
 - confidence < 0.15 → UNKNOWN (tracking too poor to classify)
-- y <= OUTSIDE_Y_MAX → OUTSIDE
-- y >= INSIDE_Y_MIN → INSIDE
-- in the gap → UNKNOWN
+- y <= OUTSIDE_Y_MAX (0.57) → OUTSIDE
+- y >= INSIDE_Y_MIN  (0.62) → INSIDE
+- in the dead-band [0.57, 0.62] → **inherit `last_zone`** (hysteresis)
+  This means the zone only changes when the eye movement is definitive,
+  preventing the tracker from flickering to UNKNOWN at the boundary.
 
 ---
 
@@ -614,16 +646,28 @@ background image (used as the backdrop during calibration).
 ```
 For each of the 9 calibration points:
   1. Show the dot on screen
-  2. Wait CALIB_SETTLE_SEC (0.4s) for the eyes to settle
+  2. Flip the frame horizontally (must match main.py's flip for consistent features)
+  3. Wait CALIB_SETTLE_SEC (0.7s) for the eyes to settle
      (the dot pulses with a ring animation during this time)
-  3. Collect iris positions for CALIB_DWELL_SEC (1.5s)
+  4. Collect iris features for CALIB_DWELL_SEC (3.0s)
+     Features collected: (+offset_x, iris_y_in_eye) — same as _raw_iris_position()
      (an arc fills around the dot showing progress)
-  4. Average all collected iris positions → one data point
+  5. Outlier rejection: discard samples more than 1.5 std devs from the mean
+  6. Take the median of remaining samples → one robust data point
 
 After all points:
-  If fewer than 4 points collected → fail (not enough data to fit)
+  If fewer than 4 points with 3+ clean samples → fail (not enough data to fit)
   Otherwise → fit polynomial, send to gaze_estimator, save to disk
 ```
+
+**Why these features?** `(+offset_x, iris_y_in_eye)` are head-movement-invariant.
+If the user shifts slightly in their chair between calibration and use, the absolute
+iris coordinates change but `offset_x` (iris position relative to eye width) and
+`iris_y_in_eye` (iris position relative to eyelid gap) stay the same.
+
+**Why median and outlier rejection?** With a cheap webcam, some frames during
+calibration will have landmark errors. Median is more robust than mean to these
+outliers — a few bad frames cannot pull the calibration point significantly off.
 
 `_render(idx, total, tx_px, ty_px, phase, elapsed)`:
 Draws the calibration UI for one frame:
@@ -849,16 +893,21 @@ API that tends to be faster. Falls back to the default backend if DirectShow is 
 Sets resolution to 640×480 and target FPS to 30.
 
 **`main()`:**
-1. Parse arguments
-2. Open camera
+1. Parse arguments (`--mode`, `--camera`, `--calibrate`, `--no-calib`, `--session`, `--windowed`)
+2. Open camera (640×480 @ 30fps via DirectShow on Windows)
 3. Create `EyeTracker` (downloads model if needed)
 4. Create `GazeEstimator` (loads calibration if file exists)
 5. Create `CockpitDisplay` (builds cockpit background)
 6. Create `SessionManager`
-7. Create and configure the OpenCV window
-8. Run optional startup calibration
+7. Create OpenCV window — **fullscreen by default**; pass `--windowed` for a resizable window
+8. Run optional startup calibration (restores fullscreen afterwards)
 9. Enter the **main loop** (see below)
 10. On exit: release camera, close tracker, save session, show debrief
+
+**Fullscreen behaviour:** The window opens fullscreen by default using
+`cv2.setWindowProperty(WINDOW_TITLE, cv2.WND_PROP_FULLSCREEN, cv2.WINDOW_FULLSCREEN)`.
+After calibration (both startup `--calibrate` and mid-session `C` key), fullscreen is
+explicitly re-applied because calibration renders its own frames and can reset window state.
 
 **The main loop** (runs ~30 times/second):
 ```python
@@ -926,11 +975,13 @@ GazeEstimator.estimate():
   Step 3: If calibrated: polynomial -> gaze=(0.52, 0.31)
           If not:        heuristic  -> gaze=(0.54, 0.28)
   Step 4: Clamp to [0,1]
-  Step 5: EMA smooth:
-          smooth_x = 0.65×0.50 + 0.35×0.54 = 0.514
-          smooth_y = 0.65×0.30 + 0.35×0.28 = 0.293
-  Step 6: confidence = min(1, 0.265/0.3) × 1.0 = 0.88
-  Step 7: y=0.293 < OUTSIDE_Y_MAX(0.54) -> zone = "OUTSIDE"
+  Step 5: velocity clamp |dy|=0.02 < GAZE_MAX_JUMP(0.09) -> pass through
+          deadzone     |dy|=0.02 >= GAZE_DEADZONE(0.022) -> update
+  Step 6: EMA smooth:
+          smooth_x = 0.82×0.50 + 0.18×0.54 = 0.507
+          smooth_y = 0.82×0.30 + 0.18×0.28 = 0.295
+  Step 7: confidence = min(1, 0.265/0.3) × 1.0 = 0.88
+  Step 8: y=0.295 < OUTSIDE_Y_MAX(0.57) -> zone = "OUTSIDE"
   Output: GazePoint(x=0.514, y=0.293, zone="OUTSIDE", confidence=0.88)
 
 SessionManager.update():
@@ -1075,20 +1126,23 @@ Or change `DEFAULT_CAMERA_INDEX = 0` in `config.py`.
 
 In `config.py`:
 ```python
-CALIB_DWELL_SEC  = 1.5   # reduce to 1.0 for faster calibration
-CALIB_SETTLE_SEC = 0.4   # time to look before collecting starts
+CALIB_DWELL_SEC  = 3.0   # reduce to 1.5 for faster calibration (less robust)
+CALIB_SETTLE_SEC = 0.7   # time to look before collecting starts
 ```
 
 ### Adjust gaze smoothing
 
 In `config.py`:
 ```python
-GAZE_SMOOTH_ALPHA = 0.65
+GAZE_SMOOTH_ALPHA = 0.82   # EMA alpha
 # Range 0.0–1.0
 # 0.0 = no smoothing, follows every raw measurement
 # 1.0 = never moves, always shows initial value
-# 0.3 = fast and responsive
-# 0.8 = very smooth but slow to react
+# 0.65 = fast and responsive (good camera)
+# 0.82 = smooth (current – tuned for cheap webcams)
+
+GAZE_DEADZONE = 0.022      # movements below this are ignored (suppresses micro-jitter)
+GAZE_MAX_JUMP = 0.09       # single-frame delta clamped to this (rejects noise spikes)
 ```
 
 ### Change how blink detection works

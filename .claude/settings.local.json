@@ -13,7 +13,9 @@
       "Bash(cd /c/Users/berke/Desktop/gaze_tracker && source venv/Scripts/activate && python -c \"\nimport sys\nsys.path.insert\\(0, '.'\\)\n# Test that gaze_estimator imports cleanly\nfrom src.gaze_estimator import GazeEstimator, GazePoint\nprint\\('gaze_estimator import OK'\\)\n# Test that calibration imports cleanly\nfrom src.calibration import Calibrator\nprint\\('calibration import OK'\\)\n\" 2>&1)",
       "Bash(cd /c/Users/berke/Desktop/gaze_tracker && source venv/Scripts/activate && python -c \"\nimport sys; sys.path.insert\\(0, '.'\\)\nfor f in ['src/config.py','src/gaze_estimator.py','src/calibration.py','src/main.py']:\n    compile\\(open\\(f\\).read\\(\\), f, 'exec'\\)\n    print\\(f'  OK  {f}'\\)\n\" 2>&1)",
       "Bash(cd /c/Users/berke/Desktop/gaze_tracker && source venv/Scripts/activate && python -c \"\nimport sys; sys.path.insert\\(0, '.'\\)\nfor f in ['src/config.py','src/eye_tracker.py','src/calibration.py']:\n    compile\\(open\\(f\\).read\\(\\), f, 'exec'\\)\n    print\\(f'  OK  {f}'\\)\n\" 2>&1)",
-      "Bash(rm:*)"
+      "Bash(rm:*)",
+      "Bash(cd /c/Users/berke/Desktop/gaze_tracker && source venv/Scripts/activate && python -c \"\nimport sys; sys.path.insert\\(0, '.'\\)\nfor f in ['src/main.py', 'src/calibration.py']:\n    compile\\(open\\(f\\).read\\(\\), f, 'exec'\\)\n    print\\(f'  OK  {f}'\\)\n\" 2>&1)",
+      "Bash(cd /c/Users/berke/Desktop/gaze_tracker && source venv/Scripts/activate && python -c \"\nimport sys; sys.path.insert\\(0, '.'\\)\nfor f in ['src/main.py', 'src/calibration.py']:\n    compile\\(open\\(f\\).read\\(\\), f, 'exec'\\)\n    print\\(f'  OK  {f}'\\)\n# Confirm no enhance references remain\nfor f in ['src/main.py', 'src/calibration.py']:\n    txt = open\\(f\\).read\\(\\)\n    hits = [w for w in ['enhance', 'CLAHE', 'SHARPEN', 'no_enhance'] if w in txt]\n    if hits: print\\(f'  WARN {f} still contains: {hits}'\\)\n    else:    print\\(f'  clean {f}'\\)\n\" 2>&1)"
     ]
   }
 }
